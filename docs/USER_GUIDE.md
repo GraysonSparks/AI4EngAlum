@@ -32,7 +32,9 @@ seconds, with a link to the official page it came from.
   it says so instead of guessing.
 - It does not answer questions unrelated to Engineering giving (athletics, admissions, other
   colleges, homework, small talk).
-- It does not store conversations.
+- It does not keep card, Social Security, bank account or other sensitive numbers. It saves each
+  question and answer with those numbers removed, so Advancement can see what visitors ask
+  (section 9).
 
 ---
 
@@ -288,5 +290,6 @@ server.
 makes it predictable to test.
 
 **How do we know it's accurate?** Before each delivery, the team runs 63 test questions with known
-correct answers (amounts, contacts, links, refusals), plus automatic checks of the form, the spam
-protection and the emails. All pass as of November 2, 2026.
+correct answers (amounts, contacts, links, refusals), plus 108 automatic checks of the form, the spam
+protection, the emails, the saved chats and their redaction, the monthly recap and the source
+priority. All pass as of November 30, 2026.
